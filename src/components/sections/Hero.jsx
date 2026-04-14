@@ -45,8 +45,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 3.0 }}
           className="text-lg sm:text-xl text-white/40 mb-10 max-w-xl mx-auto font-light"
         >
-          AI Developer · Full Stack Builder · Crafting intelligent systems
-          with modern web technologies
+          AI Developer · Full Stack Builder
         </motion.p>
 
         <motion.div
