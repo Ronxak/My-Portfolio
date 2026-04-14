@@ -1,0 +1,46 @@
+[
+    {
+        "id": "marketmind",
+        "title": "MarketMind AI",
+        "description": "An intelligent startup analysis engine leveraging RAG, vector search, and local LLMs to provide real-time competitor analysis, SWOT breakdowns, and viability scoring for startup ideas.",
+        "techStack": [
+            "Python",
+            "RAG",
+            "Sentence Transformers",
+            "FAISS",
+            "Ollama",
+            "Groq API"
+        ],
+        "github": "https://github.com/Ronxak/MarketMind-AI",
+        "live": "https://marketmind-ai-m6i294vqetshexjefqknnr.streamlit.app"
+    },
+    {
+        "id": "debatemind",
+        "title": "DebateMind AI",
+        "description": "A multi-agent AI debate system that orchestrates Pro, Anti, and Judge agents using the Anthropic API with parallel execution to challenge arguments and provide structured critical feedback.",
+        "techStack": [
+            "Python",
+            "Streamlit",
+            "Ollama",
+            "Groq API",
+            "Multi-Agent Systems"
+        ],
+        "github": "https://github.com/Ronxak/DebateMind-AI",
+        "live": "https://debatemind-ai-bhiezakttdph5xzei4svxz.streamlit.app"
+    },
+    {
+        "id": "academic-optimizer",
+        "title": "AI Academic Optimizer",
+        "description": "A machine learning system that predicts student attendance, performance, and burnout using scikit-learn pipelines with SHAP explainability and personalized optimization recommendations.",
+        "techStack": [
+            "Python",
+            "Scikit-Learn",
+            "SHAP",
+            "Streamlit",
+            "Pandas",
+            "Numpy"
+        ],
+        "github": "https://github.com/Ronxak/AI-Academic-Performance-Optimizer",
+        "live": "https://ai-academic-performance-optimizer-afa8td5pyac3dswvtseu2c.streamlit.app"
+    }
+]

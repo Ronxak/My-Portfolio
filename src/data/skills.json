@@ -1,0 +1,94 @@
+[
+    {
+        "name": "React",
+        "category": "Frontend"
+    },
+    {
+        "name": "Three.js",
+        "category": "Frontend"
+    },
+    {
+        "name": "Tailwind CSS",
+        "category": "Frontend"
+    },
+    {
+        "name": "Framer Motion",
+        "category": "Frontend"
+    },
+    {
+        "name": "Python",
+        "category": "Backend"
+    },
+    {
+        "name": "JWT/OAuth",
+        "category": "Backend"
+    },
+    {
+        "name": "Node.js",
+        "category": "Backend"
+    },
+    {
+        "name": "Flask",
+        "category": "Backend"
+    },
+    {
+        "name": "PostgreSQL",
+        "category": "Backend"
+    },
+    {
+        "name": "Machine Learning",
+        "category": "AI/ML"
+    },
+    {
+        "name": "Deep Learning",
+        "category": "AI/ML"
+    },
+    {
+        "name": "Gen AI",
+        "category": "AI/ML"
+    },
+    {
+        "name": "LLM",
+        "category": "AI/ML"
+    },
+    {
+        "name": "Agentic Workflows",
+        "category": "AI/ML"
+    },
+    {
+        "name": "RAG",
+        "category": "AI/ML"
+    },
+    {
+        "name": "Scikit-Learn",
+        "category": "AI/ML"
+    },
+    {
+        "name": "FAISS",
+        "category": "AI/ML"
+    },
+    {
+        "name": "Git & GitHub",
+        "category": "Tools"
+    },
+    {
+        "name": "Vercel/Render",
+        "category": "Tools"
+    },
+    {
+        "name": "Hugging Face",
+        "category": "Tools"
+    },
+    {
+        "name": "LangChain",
+        "category": "Tools"
+    },
+    {
+        "name": "LangSmith",
+        "category": "Tools"
+    },
+    {
+        "name": "Docker",
+        "category": "Tools"
+    }
+]
